@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>世界时区时间</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">World Time Zones</p>
+          <h1 id="page-title">各个时区当前时间</h1>
+          <p class="hero-copy">
+            实时查看全球主要城市时间、日期、UTC 偏移和昼夜状态，适合安排会议、旅行和跨时区协作。
+          </p>
+        </div>
+        <div class="local-clock" aria-live="polite">
+          <span>你的本地时间</span>
+          <strong id="local-time">--:--:--</strong>
+          <small id="local-zone">正在读取本地时区</small>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="时区筛选">
+        <label for="zone-search">搜索城市或时区</label>
+        <input
+          id="zone-search"
+          type="text"
+          placeholder="例如：北京、London、UTC+8"
+          autocomplete="off"
+        />
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2>全球主要时区</h2>
+          <p id="last-updated">每秒自动更新</p>
+        </div>
+        <div id="timezone-grid" class="timezone-grid" aria-live="polite"></div>
+        <p id="empty-state" class="empty-state" hidden>没有找到匹配的时区。</p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
